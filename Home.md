@@ -1,5 +1,9 @@
 ### Why this library was created?
 
+<img src="http://material-design.storage.googleapis.com/publish/v_2/material_ext_publish/0Bx4BSt6jniD7aUEtMG1ielNEaEk/whatismaterial_environment_shadow1.png" width="200" height="200"/>
+<img src="http://material-design.storage.googleapis.com/publish/v_2/material_ext_publish/0Bx4BSt6jniD7ZlNXZTJFX245YUE/whatismaterial_environment_shadow2.png" width="200" height="200"/>
+<img src="http://material-design.storage.googleapis.com/publish/v_2/material_ext_publish/0Bx4BSt6jniD7Z19QQzFJWXhYT0E/whatismaterial_environment_shadow3.png" width="200" height="200"/>
+
 _"Within the material environment, virtual lights illuminate the scene and allow objects to cast shadows. A key light creates directional shadows, while an ambient light creates consistent, soft shadows from all angles."_ - [Google Material Design Specs](http://www.google.com/design/spec/what-is-material/environment.html#environment-light-shadow)
 
 With introduction of Material Design shadow is now highly usable 'ingredient' for 'cooking' Android Material Components like [Raised Button](http://www.google.com/design/spec/components/buttons.html#buttons-flat-raised-buttons), [Floating Action Button](http://www.google.com/design/spec/components/buttons.html#buttons-floating-action-button) or just background for dialog. 
