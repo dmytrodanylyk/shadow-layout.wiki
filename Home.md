@@ -23,3 +23,11 @@ To display shadow for your components you have 2 approach:
 
 1. For every component you need shadow image for all `drawable-dpi` folders
 2. Ton's of resources increase apk size
+
+Because `CardView` is not enough and making a lot of background images is annoying, I created **ShadowLayout**.
+
+### How it works?
+
+ShadowLayout - is a custom view group which wrap View and display shadow for pre Lollipop devices. It doesn't analyze view outline, so _ShadowLayout_ can draw square, rounded corner or circle shadow.
+
+To draw shadow, _Paint_ object with shadow layer is used. Generated _Bitmap_ is set as a background to _ShadowLayout_ with padding, to prevent child view overlap shadow.
