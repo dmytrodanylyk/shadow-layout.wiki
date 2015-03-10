@@ -24,7 +24,7 @@ To display shadow for your components you have 2 approach:
 1. For every component you need shadow image for all `drawable-dpi` folders
 2. Ton's of resources increase apk size
 
-Because `CardView` is not enough and making a lot of background images is annoying, I created **ShadowLayout**.
+Because `CardView` is not enough and making a lot of background images is annoying, I created have **ShadowLayout**.
 
 ### How it works?
 
